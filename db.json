@@ -1,22 +1,10 @@
 {
   "projects": [
     {
-        title: "Railway Ticketing System",
-        caption: "Railway Ticketing System",
-        image: "images/train.jpg",
-        alt: "Railway Ticketing System",
-        description:
-            "A distributed train ticketing platform built with Spring Boot, Redis, and message queues. Supports real-time seat locking and rollback for high concurrency scenarios.",
-        link: "#"
-    },
-    {
-        title: "Basketball Player Tracking Platform",
-        caption: "Basketball Player Tracking Platform",
-        image: "images/bball-tracking.png",
-        alt: "Node.js + MongoDB basketball tracking platform",
-        description:
-            "A full-stack basketball player tracking web app built with Node.js, Express, and MongoDB. Supports CRUD operations on player stats.",
-        link: "https://github.com/jialinzhang010/4-final-project-bball-player-track"
+      "title": "Example Project",
+      "description": "This works.",
+      "link": "#"
     }
-]
+  ]
 }
+
